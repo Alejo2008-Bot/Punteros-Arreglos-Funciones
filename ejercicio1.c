@@ -8,6 +8,5 @@ int main()
         printf("%.2f ",v[i]);
     }
     
-
     return 0;
 }
